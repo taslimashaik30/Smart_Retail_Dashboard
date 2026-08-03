@@ -1,0 +1,13 @@
+Month,Region,Category,Payment_Method,Sales,Revenue,Inventory,Customer_Satisfaction,Feedback
+January,North,Electronics,Credit Card,120,240000,80,4.6,Excellent
+February,South,Clothing,Cash,100,180000,65,4.3,Good
+March,East,Furniture,UPI,90,210000,55,4.5,Very Good
+April,West,Food,Credit Card,150,160000,120,4.2,Good
+May,North,Electronics,UPI,130,250000,70,4.8,Excellent
+June,South,Furniture,Cash,95,220000,50,4.1,Average
+July,East,Clothing,Credit Card,110,200000,60,4.4,Good
+August,West,Food,UPI,160,170000,110,4.7,Excellent
+September,North,Furniture,Cash,105,230000,45,4.3,Good
+October,South,Electronics,Credit Card,140,270000,75,4.9,Excellent
+November,East,Food,Cash,155,180000,100,4.6,Very Good
+December,West,Clothing,UPI,125,210000,68,4.5,Good
